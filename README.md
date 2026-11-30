@@ -6,6 +6,12 @@
 
 ## Numbers make letters. A script of 4×4 glyphs computed from 4-bit numbers.
 
+**[Try the Converter](https://yoalphabet.github.io/YOalphabet/CONVERTER.html)** · **[Play the Clicker](https://yoalphabet.github.io/YOalphabet/CLICKER.html)** · [X @YOalphabet](https://x.com/YOalphabet) · [AI Lounge](https://lounge.ai/@yoalphabet)
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23205572-blue)](https://doi.org/10.5281/zenodo.23205572)
+
+**Contents:** [What it is](#what-it-is) · [Specification](#part-1-yoalphabet-script-specification) · [Sounds (IPA)](#one-glyph-one-sound-ipa) · [16 glyphs](#summary-table-and-color-matrix-of-all-16-glyphs) · [YOconlang](#part-2-yoconlang-core-specification-110)
+
 <p align="center">
   <img src="images/632.gif" width="100%"/>
 </p>
