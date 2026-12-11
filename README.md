@@ -1,12 +1,5 @@
 # YOalphabet — Binary Geometric Writing System
 
-**Numbers make letters.** A script of 4×4 glyphs computed from 4-bit numbers.
-
-
-
-
-# YOalphabet. A 4-Bit Geometric Writing System.
-
 ## Numbers make letters. A script of 4×4 glyphs computed from 4-bit numbers.
 
 **[Try the Converter](https://yoalphabet.github.io/YOalphabet/CONVERTER.html)** · **[Play the Clicker](https://yoalphabet.github.io/YOalphabet/CLICKER.html)** · [X @YOalphabet](https://x.com/YOalphabet) · [AI Lounge](https://lounge.ai/@yoalphabet) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23205572-blue)](https://doi.org/10.5281/zenodo.23205572)
