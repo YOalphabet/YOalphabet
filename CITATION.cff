@@ -5,8 +5,8 @@ authors:
   - family-names: "Patoka"
     given-names: "Yevhen"
     # orcid: "https://orcid.org/0009-0009-0599-9486"
-version: "1.2.0"
-date-released: 2027-01-03
+version: "1.1.1"
+date-released: 2026-12-14
 repository-code: "https://github.com/YOalphabet/YOalphabet.git"
 keywords:
   - "yoconlang"
