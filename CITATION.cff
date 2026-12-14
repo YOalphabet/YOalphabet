@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this specification, please cite it using these metadata."
-title: "YOalphabet. A 4-Bit Geometric Writing System"
+title: "YOalphabet — Binary Geometric Writing System"
 authors:
   - family-names: "Patoka"
     given-names: "Yevhen"
