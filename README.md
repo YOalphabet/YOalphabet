@@ -452,6 +452,37 @@ To extend the baseline **YOalphabet** (16 core glyphs) to the full 26-letter Ame
 
 ---
 
+
+#### Adaptation of YOalphabet to the English Alphabet (Single-Use Vowels Variant)
+This extension retains the 16 base glyph identifiers and adds an internal dot modifier to distinguish 10 additional letters.
+
+**Vowel Purity Principle:** All 5 base vowel glyphs (**O, A, E, U, I**) are strictly single-use and **never** receive a dot modifier. This guarantees that any un-modified glyph with a line density of 2 lines is unequivocally a pure vowel. All 10 modified letters are derived exclusively from consonant donor glyphs.
+
+To extend baseline **YOalphabet** to the full 26-letter American alphabet while preserving its 4-bit geometric architecture, a **two-register system** is implemented:
+* **Register 1 (Base):** The 16 original letters encoded by clean geometric glyphs (5 vowels + 11 consonants). Accounts for **~78%** of letter occurrences in standard English.
+* **Register 2 (Modified):** The 10 remaining letters encoded using Register 1 consonant donor glyphs with an **internal diacritic dot** placed inside the bounding box. Accounts for **~22%** of letter occurrences in standard English.
+
+##### Two-Register Mapping Matrix
+| Donor Glyph | Register 1 (Base) | Register 2 (+ Internal Dot) | Pair Type | Phonetic / Graphic Rationale |
+| :--- | :---: | :---: | :---: | :--- |
+| **[o]** | **O** | — | — | Pure single-use vowel (never modified). |
+| **[a]** | **A** | — | — | Pure single-use vowel (never modified). |
+| **[e]** | **E** | — | — | Pure single-use vowel (never modified). |
+| **[t]** | **T** | **D** | Phonetic | Voiced pair for unvoiced stop /t/. |
+| **[u]** | **U** | — | — | Pure single-use vowel (never modified). |
+| **[n]** | **N** | — | — | Consonant donor reserved for extensions. |
+| **[l]** | **L** | **R** | Phonetic | Pair of liquid sonorants (/l/ and /r/). |
+| **[v]** | **V** | **F** | Phonetic | Unvoiced pair for voiced fricative /v/. |
+| **[i]** | **I** | — | — | Pure single-use vowel (never modified). |
+| **[b]** | **B** | **W** | Phonetic | Bilabial pair: stop /b/ to semivowel /w/. |
+| **[s]** | **S** | **Z** | Phonetic | Voiced pair for unvoiced fricative /s/. |
+| **[h]** | **H** | **G** | Phonetic | Velar/glottal pair (shared place of articulation). |
+| **[p]** | **P** | **Q** | Graphic | Visual mirrored letter pair (p/q). |
+| **[m]** | **M** | **X** | Consonant Donor | Consonant donor assignment for letter X. |
+| **[k]** | **K** | **C** | Phonetic | Hard /k/ sound mapped to letter C. |
+| **[j]** | **J** | **Y** | Phonetic | IPA [j] sound corresponds to English semivowel Y. |
+
+---
 ###  Tactile & Braille Interface YOalphabet
 
 The 4-bit full isomorphism of **YOalphabet** extends naturally beyond visual rendering and computer vision into a high-efficiency tactile writing system. **YOalphabet** is designed for refreshable Braille displays, micro-relief paper embossing, tactile packaging markers, and haptic feedback devices.
