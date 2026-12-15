@@ -452,6 +452,7 @@ To extend the baseline **YOalphabet** (16 core glyphs) to the full 26-letter Ame
 
 ---
 
+## Adaptation of YOalphabet to the English Alphabet NEW
 
 #### Adaptation of YOalphabet to the English Alphabet (Single-Use Vowels Variant)
 This extension retains the 16 base glyph identifiers and adds an internal dot modifier to distinguish 10 additional letters.
@@ -481,6 +482,13 @@ To extend baseline **YOalphabet** to the full 26-letter American alphabet while 
 | **[m]** | **M** | **X** | Consonant Donor | Consonant donor assignment for letter X. |
 | **[k]** | **K** | **C** | Phonetic | Hard /k/ sound mapped to letter C. |
 | **[j]** | **J** | **Y** | Phonetic | IPA [j] sound corresponds to English semivowel Y. |
+
+
+<p align="center">
+  <img src="images/534.jpg" width="80%"/>
+</p>
+
+While an internal dot is the standard modifier, any distinct diacritic or modifying marker (such as a ring, dash, accent, or color shift) can be used in its place, provided it remains visually unambiguous.
 
 ---
 ###  Tactile & Braille Interface YOalphabet
