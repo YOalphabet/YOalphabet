@@ -365,7 +365,16 @@ Across all handwritten styles, the following should remain recognizable:
 A handwritten form may look softer, slanted, or more organic, but it should not become a different glyph.
 
 Optional Ascenders and Descenders (Readability Adaptation)
+
 While the canonical square bounding box (1:1) provides uniform geometry for displays and machine-readable markers, YOalphabet is simple to write and read, and allows adding ascenders and descenders in typographic or handwritten fonts when needed. Extending selected vertical strokes above or below the central x-height creates distinct word silhouettes for long-form reading while leaving the underlying 4-bit glyph identity unchanged.
+
+Calligraphic Ductus: The 4 Invariant Rules
+
+To adapt the 4×4 matrix into expressive calligraphy or rapid handwriting without losing structural readability, four topological rules apply ("Bend the grid, keep the bits"):
+1. Topology Over Geometry: Sharp 90° corners may become fluid arcs, curves, or slanted strokes. A bit's state (1 or 0) is defined by an intentional stroke within its active edge zone and direction, not by rigid grid lines.
+2. Mass vs. Hairline (Contrast Rule): Active bits (1) are written with deliberate nib pressure, heavier ink mass, or a clear stroke stop. Empty bit positions (0) and cursive connecting ligatures are kept as thin hairlines or clean air gaps so transitions are not misread as active edges.
+3. Orientation Anchor: To prevent rotational ambiguity on dynamic baselines, each glyph starts from a fixed entry zone and finishes with a consistent directional exit terminal or descender.
+4. Glyph Isolation (The Air Pocket): Glyphs may be stacked vertically or connected via outer edge ligatures, but strokes must not cross the inner core of an adjacent glyph. Preserving an untouched central space keeps all 16 states distinct in dense handwriting.
 
 ---
 ### Why the form is easy to make
