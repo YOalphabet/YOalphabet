@@ -364,7 +364,7 @@ Across all handwritten styles, the following should remain recognizable:
 
 A handwritten form may look softer, slanted, or more organic, but it should not become a different glyph.
 
-Optional Ascenders and Descenders (Readability Adaptation)
+#### Optional Ascenders and Descenders (Readability Adaptation)
 
 While the canonical square bounding box (1:1) provides uniform geometry for displays and machine-readable markers, YOalphabet is simple to write and read, and allows adding ascenders and descenders in typographic or handwritten fonts when needed. Extending selected vertical strokes above or below the central x-height creates distinct word silhouettes for long-form reading while leaving the underlying 4-bit glyph identity unchanged.
 
