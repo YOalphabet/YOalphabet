@@ -426,7 +426,7 @@ The 4-bit full isomorphism of **YOalphabet** naturally extends beyond visual gly
 * **Sensors and VR/AR gloves:** a 4-bit finger state is easy to read in principle; practical accuracy is unknown.
 
 ---
-## Adaptation of YOalphabet to the English Alphabet
+## Adaptation of YOalphabet to the English Alphabet. Variant A (Legacy)
 
 This extension retains the sixteen base glyph identifiers and adds a dot modifier to distinguish additional letters. The modifier carries information beyond the base four-bit identifier and must be represented explicitly in digital encoding.
 
