@@ -12,8 +12,6 @@
   <img src="images/632.gif" width="100%"/>
 </p>
 
-https://youtube.com/shorts/iUaotBFP6rg?si=pAXk1_OGDKOfenu7
-
 https://youtube.com/shorts/cp-JEl4mo9w?si=RFQDlmGJf63UlTJV
 
 https://youtube.com/shorts/sHpFRv0Luzk?feature=share
