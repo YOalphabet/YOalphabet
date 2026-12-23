@@ -17,9 +17,6 @@ https://youtube.com/shorts/cp-JEl4mo9w?si=RFQDlmGJf63UlTJV
 https://youtube.com/shorts/sHpFRv0Luzk?feature=share
 
 
-<video src="images/YO.mp4" controls="controls" style="max-width: 100%;"></video>
-
-
 
 ## What it is
 
