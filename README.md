@@ -12,11 +12,6 @@
   <img src="images/632.gif" width="100%"/>
 </p>
 
-
-<p align="center">
-  <img src="images/537.jpg" width="100%"/>
-</p>
-
 https://youtube.com/shorts/iUaotBFP6rg?si=pAXk1_OGDKOfenu7
 
 https://youtube.com/shorts/cp-JEl4mo9w?si=RFQDlmGJf63UlTJV
@@ -893,5 +888,11 @@ If you would like to support the project, please contact the author: [X](https:/
 [![X (Twitter) Follow](https://img.shields.io/badge/X%20(Twitter)-Follow%20%40YOalphabet-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOalphabet)
 
 <p align="center">
-  <img src="images/631.gif" width="80%"/>
+  <img src="images/631.gif" width="50%"/>
 </p>
+
+
+<p align="center">
+  <img src="images/537.jpg" width="50%"/>
+</p>
+
