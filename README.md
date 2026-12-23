@@ -348,11 +348,6 @@ Handwritten variation is intended to preserve glyph identity, but readability an
   <img src="images/419.png" width="90%"/>
 </p>
 
-<p align="center">
-  <img src="images/545.jpg" width="90%"/>
-</p>
-
- 
  #### What must remain stable
 
 Across all handwritten styles, the following should remain recognizable:
