@@ -261,6 +261,17 @@ Small by design. YOalphabet has 16 sounds on purpose: 16 is exactly what four bi
 </p>
 
 ---
+
+### Normative Stability & Zero-Bloat Guarantee
+
+> **Mathematically locked at 16 glyphs forever.** Because the script maps 1:1 to a 4-bit nibble ($2^4 = 16$), a 17th base character cannot exist—guaranteeing zero feature creep and permanent backward compatibility.
+
+* **100% Address Space Utilization:** Every state from `0000` (`0x0`) to `1111` (`0xF`) is allocated. There are no reserved slots, deprecated characters, or arbitrary "v2.0" letter additions—not even the author can alter the 16-glyph core without breaking the underlying Boolean geometry.
+* **Immutable Parsers & Hardware:** Any decoder, font renderer, or microcontroller routine built for the 4-bit core today will remain 100% valid indefinitely.
+* **Extensible by Layering, Never by Bloat:** Adaptations for larger alphabets (such as the 26-letter English mapping) are achieved strictly through non-destructive outer modifiers (e.g., an internal dot) while leaving the 16-glyph foundation untouched.
+
+---
+
 ##  Spatial Layout Specification & The 4x4 Script Passport
 
 Every document, digital interface, or isolated text asset within the YOalphabet must conform to a strict spatial, geometric, and calibration protocol to support consistent reading by both people and software:
