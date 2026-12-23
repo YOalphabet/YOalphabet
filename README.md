@@ -433,7 +433,7 @@ To extend the baseline **YOalphabet** (16 core glyphs) to the full 26-letter Ame
 * **Register 2 (Modified):** The 10 remaining letters encoded using Register 1 donor glyphs with an **internal diacritic dot** placed inside the bounding box. Accounts for **~22%** of letter occurrences in standard English.
 
 <p align="center">
-  <img src="images/530.jpeg" width="80%"/>
+  <img src="images/530.jpeg" width="50%"/>
 </p>
 
 ###  Two-Register Mapping Matrix
@@ -536,7 +536,7 @@ Unlike legacy 6-dot or 8-dot Braille systems that require arbitrary memorization
 A notational mapping of the 16 Socionics/MBTI-style type codes onto 4-bit registers. It is only a labelling convenience: these typologies have limited scientific validation, their letter conventions differ, and no claim is made about personality.
 
 <p align="center">
-  <img src="images/531.jpg" width="80%"/>
+  <img src="images/531.jpg" width="60%"/>
 </p>
 
 | Bit Register | Value = `0` | Value = `1` |
