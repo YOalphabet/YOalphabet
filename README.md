@@ -48,7 +48,7 @@ The shape follows from the code by rule, and the code can be read back from the 
   <img src="images/401.png" width="90%"/>
 </p>
 
-# PART 1: YOalphabet Script Specification
+# PART 1: YOalphabet Script Specification. Core Spec: Locked (16/16 Glyphs)
 
 The whole glyph, outer edges and internal diagonals, is computed from four bits. The edges copy the bits directly; the diagonals follow from two Boolean formulas. No shape table is needed.
 YOalphabet is a deterministic writing system generated from a 4-bit code.
