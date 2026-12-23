@@ -405,6 +405,13 @@ The 4-bit geometric topology of **YOalphabet** scales seamlessly into discrete, 
   <img src="images/513.jpg" width="45%"/>
 </p>
 
+### Extreme Minimalism: 3×3 Pixel / Dot Grid (9 Bits per Glyph)
+
+Because YOalphabet uses only orthogonal edges and 45° diagonals, all 16 glyphs scale down to the theoretical physical minimum for legible typography: a **3×3 matrix (9 dots per character)**—with zero ambiguity or character collisions.
+
+* **100% Pixel Utilization:** The 8 perimeter dots render the active edge registers and diagonal endpoints, while the single center dot resolves internal diagonals (`×`, `/`, `\`).
+* **Ultra-Compact Footprint:** Unlike standard Latin pixel fonts (which require at least `3×5` or `5×5` grids to avoid merging letters like `B`, `8`, and `0`), a complete YOalphabet glyph fits into just **9 bits of bitmap memory**—ideal for micro-LED arrays, favicons, low-res pixel art, and optical tags.
+
 * **Hardware Parity:** Directly executable on $5 \times 5$ or $7 \times 7$ LED / flip-dot driver chips with zero pixel interpolation.
 * **Tactile Readability:** Provides an immediate physical bridge for micro-pin haptic displays and relief embossing.
 
