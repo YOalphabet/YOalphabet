@@ -334,6 +334,10 @@ The converter implements the glyph construction rules from this specification. I
 
 ###  UI/UX & Visual Style Adaptability (Skinning Example)
 
+
+[![1 alphabet, 77 styles YOalphabet](https://youtube.com)](https://youtube.com/shorts/sHpFRv0Luzk?feature=share "Watch on YouTube Shorts")
+
+
 While the underlying 4-bit hardware topology and mathematical matrix remain 100% invariant, the visual layer of **YOalphabet** acts as an adaptable UI/UX skin. 
 
 Developers and UI designers can re-render the script across diverse visual themes—ranging from high-contrast HUDs and bioluminescent interfaces to retro-futuristic or cyberpunk styles—without breaking the deterministic machine readability.
