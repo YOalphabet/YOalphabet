@@ -28,20 +28,6 @@ One glyph is four things at once:
 
 The shape follows from the code by rule, and the code can be read back from the shape. The phonetic value is a convention of the system.
 
-
-
-
-https://github.com/user-attachments/assets/1e7387f5-3adc-4bfb-8641-252d38b223ba
-
-
-
-
-
-
-
-
-
-
 ## At a glance
 
 - **16 glyphs, 44 lines:** 32 outer edges and 12 internal diagonals.
