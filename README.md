@@ -9,6 +9,10 @@
 **Contents:** [What it is](#what-it-is) · [Specification](#part-1-yoalphabet-script-specification) · [Sounds (IPA)](#one-glyph-one-sound-ipa) · [16 glyphs](#summary-table-and-color-matrix-of-all-16-glyphs) · [YOconlang](#part-2-yoconlang-core-specification-110)
 
 <p align="center">
+  <img src="images/523.jpg" width="100%"/>
+</p>
+
+<p align="center">
   <img src="images/632.gif" width="100%"/>
 </p>
 
