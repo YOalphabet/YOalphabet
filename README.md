@@ -12,12 +12,6 @@
   <img src="images/632.gif" width="100%"/>
 </p>
 
-https://youtube.com/shorts/cp-JEl4mo9w?si=RFQDlmGJf63UlTJV
-
-https://youtube.com/shorts/sHpFRv0Luzk?feature=share
-
-
-
 ## What it is
 
 YOalphabet is a script of 16 core glyphs. Each glyph lives in a square, and the four edges of that square are four bits. If a bit is 1, the edge is drawn; if it is 0, the edge stays empty. Internal diagonals complete each glyph, so that every glyph has a fixed line density.
