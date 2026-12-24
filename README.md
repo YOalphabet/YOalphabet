@@ -328,7 +328,7 @@ The converter implements the glyph construction rules from this specification. I
 
 ###  UI/UX & Visual Style Adaptability (Skinning Example)
 
-[![YouTube Shorts](https://shields.io)](https://youtube.com/shorts/sHpFRv0Luzk?feature=share)
+[![Watch 77 styles YOalphabet YouTube Shorts](https://shields.io)](https://youtube.com/shorts/sHpFRv0Luzk?feature=share)
 
 
 While the underlying 4-bit hardware topology and mathematical matrix remain 100% invariant, the visual layer of **YOalphabet** acts as an adaptable UI/UX skin. 
@@ -911,4 +911,6 @@ If you would like to support the project, please contact the author: [X](https:/
 <p align="center">
   <img src="images/537.jpg" width="50%"/>
 </p>
+
+[![Watch 77 styles YOalphabet YouTube Shorts](https://shields.io)](https://youtube.com/shorts/sHpFRv0Luzk?feature=share)
 
