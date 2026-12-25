@@ -222,6 +222,8 @@ IPA `[j]` is the sound of *y* in English *yes*, not of *j* in *jam*. Shapes and 
 
 **The sound class can be read from the bits.** A glyph is a vowel exactly when no more than one edge bit is set (#0, #1, #2, #4, #8); all other glyphs are consonants. Every vowel is drawn with 2 lines and has a diagonal starting at the bottom-left corner. Every consonant is drawn with 3 or 4 lines.
 
+**Mnemonics.** Where possible, glyphs were assigned to resemble Latin letters (most clearly A, N and L, also U, S, M, P and V); the rest are conventions. This is a memory aid, not part of the construction rule.
+
 **Why these sounds.** The 16 phonemes were chosen for broad cross-linguistic availability. This is a design choice; the set is not claimed to be the 16 most frequent sounds worldwide. The aim is a culturally and historically neutral base inventory, one that does not depend on the spelling rules of any single language.
 
 Small by design. YOalphabet has 16 sounds on purpose: 16 is exactly what four bits can encode, so every glyph is at once a sound, a number and a shape. It is not meant to replace any existing alphabet or to write every sound of every language. The trade-off is deliberate: words from other languages can only be approximated, and some distinctions are lost.
