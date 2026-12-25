@@ -6,7 +6,7 @@
 
 **[Try the Converter](https://yoalphabet.github.io/YOalphabet/CONVERTER.html)** · **[Play the Clicker](https://yoalphabet.github.io/YOalphabet/CLICKER.html)** · [X @YOalphabet](https://x.com/YOalphabet) · [AI Lounge](https://lounge.ai/@yoalphabet) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23205572-blue)](https://doi.org/10.5281/zenodo.23205572)
 
-**Contents:** [What it is](#what-it-is) · [Specification](#part-1-yoalphabet-script-specification) · [Sounds (IPA)](#one-glyph-one-sound-ipa) · [16 glyphs](#summary-table-and-color-matrix-of-all-16-glyphs) · [YOconlang](#part-2-yoconlang-core-specification-110)
+**Contents:** [What it is](#what-it-is) · [Specification](#part-1-yoalphabet-script-specification) · [Sounds (IPA)](#one-glyph-one-sound-ipa) · [16 glyphs](#summary-table-and-color-matrix-of-all-16-glyphs) · [English alphabet](#adaptation-of-yoalphabet-to-the-english-alphabet) · [YOconlang](#part-2-yoconlang-core-specification-110)
 
 <p align="center">
   <img src="images/523.jpg" width="100%"/>
@@ -273,6 +273,44 @@ Small by design. YOalphabet has 16 sounds on purpose: 16 is exactly what four bi
 
 ---
 
+## Adaptation of YOalphabet to the English Alphabet
+
+This extension retains the 16 base glyph identifiers and adds an internal dot modifier to distinguish 10 additional letters. This is an orthographic mapping of English letters, not a phonemic transcription of English pronunciation. The modifier carries information beyond the base four-bit identifier and must be represented explicitly in digital encoding.
+
+**Vowel Purity Principle:** All 5 base vowel glyphs (**O, A, E, U, I**) are strictly single-use and **never** receive a dot modifier. This guarantees that any un-modified glyph with a line density of 2 lines is unequivocally a pure vowel. All 10 modified letters are derived exclusively from consonant donor glyphs.
+
+To extend baseline **YOalphabet** to the full 26-letter American alphabet while preserving its 4-bit geometric architecture, a **two-register system** is implemented:
+* **Register 1 (Base):** The 16 original letters encoded by clean geometric glyphs (5 vowels + 11 consonants). Accounts for **~78%** of letter occurrences in standard English.
+* **Register 2 (Modified):** The 10 remaining letters encoded using Register 1 consonant donor glyphs with an **internal diacritic dot** placed inside the bounding box. Accounts for **~22%** of letter occurrences in standard English.
+
+##### Two-Register Mapping Matrix
+| Donor Glyph | Register 1 (Base) | Register 2 (+ Internal Dot) | Pair Type | Phonetic / Graphic Rationale |
+| :--- | :---: | :---: | :---: | :--- |
+| **[o]** | **O** | — | — | Pure single-use vowel (never modified). |
+| **[a]** | **A** | — | — | Pure single-use vowel (never modified). |
+| **[e]** | **E** | — | — | Pure single-use vowel (never modified). |
+| **[t]** | **T** | **D** | Phonetic | Voiced pair for unvoiced stop /t/. |
+| **[u]** | **U** | — | — | Pure single-use vowel (never modified). |
+| **[n]** | **N** | — | — | Consonant donor reserved for extensions. |
+| **[l]** | **L** | **R** | Phonetic | Pair of liquid sonorants (/l/ and /r/). |
+| **[v]** | **V** | **F** | Phonetic | Unvoiced pair for voiced fricative /v/. |
+| **[i]** | **I** | — | — | Pure single-use vowel (never modified). |
+| **[b]** | **B** | **W** | Phonetic | Bilabial pair: stop /b/ to semivowel /w/. |
+| **[s]** | **S** | **Z** | Phonetic | Voiced pair for unvoiced fricative /s/. |
+| **[h]** | **H** | **G** | Phonetic | Velar/glottal pair (shared place of articulation). |
+| **[p]** | **P** | **Q** | Graphic | Visual mirrored letter pair (p/q). |
+| **[m]** | **M** | **X** | Consonant Donor | Consonant donor assignment for letter X. |
+| **[k]** | **K** | **C** | Phonetic | Hard /k/ sound mapped to letter C. |
+| **[j]** | **J** | **Y** | Phonetic | IPA [j] sound corresponds to English semivowel Y. |
+
+
+<p align="center">
+  <img src="images/534.jpg" width="80%"/>
+</p>
+
+While an internal dot is the standard modifier, any distinct diacritic or modifying marker (such as a ring, dash, accent, or color shift) can be used in its place, provided it remains visually unambiguous.
+
+---
 ##  Spatial Layout Specification & The 4x4 Script Passport
 
 Every document, digital interface, or isolated text asset within the YOalphabet must conform to a strict spatial, geometric, and calibration protocol to support consistent reading by both people and software:
