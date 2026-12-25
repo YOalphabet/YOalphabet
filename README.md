@@ -782,7 +782,8 @@ Like the digit names, these forms coincide with ordinary CV particles. Inside th
 
 ---
 
-**Vowel-pair pronunciation mode:** Each four-bit glyph may be read as two vowels. The upper bit pair selects the first vowel and the lower bit pair selects the second vowel: `00=o`, `01=a`, `10=i`, `11=u`. This produces the sixteen VV names `oo, oa, oi, ou, ao, aa, ai, au, io, ia, ii, iu, uo, ua, ui, uu`.
+**Vowel-pair pronunciation mode:** Each four-bit glyph may be read as two vowels. The upper bit pair selects the first vowel and the lower bit pair selects the second vowel: `00=o`, `01=a`, `10=i`, `11=u`. This produces the sixteen VV names `oo, oa, oi, ou, ao, aa, ai, au, io, ia, ii, iu, uo, ua, ui, uu`. 
+The idea of naming each half of a nibble with its own sound was used earlier in Boby Lapointe's Bibi-binary system (1968), which pairs a consonant with a vowel.
 
 ---
 
