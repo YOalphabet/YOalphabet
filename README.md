@@ -69,6 +69,10 @@ Rule: If a bit is "1", the line is drawn; if "0", it remains empty. They are act
   <img src="images/406.png" width="90%"/>
 </p>
 
+<p align="center">
+  <img src="images/555.jpg" width="90%"/>
+</p>
+
 
 | Bit | Weight | Binary | Shape Element |
 | :--- | :--- | :--- | :--- |
