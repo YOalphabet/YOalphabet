@@ -381,7 +381,7 @@ Developers and UI designers can re-render the script across diverse visual theme
 </p>
 
 
-> **UI/UX Core Principle:** The aesthetic rendering is purely cosmetic. Whether displayed as a glowing neon HUD or a minimalist vector outline, the 4 outer edge registers ($2^0, 2^1, 2^2, 2^3$) maintain an exact, a defined mapping between glyph identifiers and rendered forms.
+> **UI/UX Core Principle:** The aesthetic rendering is purely cosmetic. Whether displayed as a glowing neon HUD or a minimalist vector outline, the 4 outer edge registers ($2^0, 2^1, 2^2, 2^3$) maintain an exact a defined mapping between glyph identifiers and rendered forms.
 
 ---
 ### Developing Handwritten Forms
@@ -555,12 +555,6 @@ Byte level: Two glyphs form one byte: first glyph: high nibble; second glyph: lo
 Word level: Sixteen glyphs form one 64-bit value: 16 glyphs = 16 nibbles = 8 bytes = 64 bits.
 This encoding is optional. YOalphabet is primarily a geometric writing system; binary interpretation is intended for software, identifiers, displays, and machine-readable interfaces.
 It does not change the way the script is read, written, or understood as a writing system.
-
-
-[![X (Twitter) Follow](https://img.shields.io/badge/X%20(Twitter)-Follow%20%40YOalphabet-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOalphabet)
-
-### [Try the YOalphabet Converter Online: type or paste text, see the glyphs, and save them as a .jpg. Works offline in any browser.](https://yoalphabet.github.io/YOalphabet/CONVERTER.html)
-
 
 <p align="center">
   <img src="images/402.png" width="90%"/>
@@ -867,6 +861,8 @@ If you would like to support the project, please contact the author: [X](https:/
 
 [![X (Twitter) Follow](https://img.shields.io/badge/X%20(Twitter)-Follow%20%40YOalphabet-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOalphabet)
 
+[![Watch: 77 styles of YOalphabet](https://img.shields.io/badge/YouTube-77%20styles%20of%20YOalphabet-red?logo=youtube)](https://youtube.com/shorts/sHpFRv0Luzk?feature=share)
+
 <p align="center">
   <img src="images/631.gif" width="50%"/>
 </p>
@@ -876,6 +872,5 @@ If you would like to support the project, please contact the author: [X](https:/
   <img src="images/537.jpg" width="50%"/>
 </p>
 
-[![Watch: 77 styles of YOalphabet](https://img.shields.io/badge/YouTube-77%20styles%20of%20YOalphabet-red?logo=youtube)](https://youtube.com/shorts/sHpFRv0Luzk?feature=share)
 
 
