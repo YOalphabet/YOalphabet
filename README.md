@@ -70,7 +70,7 @@ Rule: If a bit is "1", the line is drawn; if "0", it remains empty. They are act
 </p>
 
 <p align="center">
-  <img src="images/555.jpg" width="90%"/>
+  <img src="images/528.jpg" width="90%"/>
 </p>
 
 
