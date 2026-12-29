@@ -391,6 +391,10 @@ In rapid handwritten forms, the balancing diagonal may be omitted in the four co
 
 An experimental goal is to write most glyphs in one continuous motion. In the current set, 15 of 16 glyphs can potentially be written without lifting the pen; the zero glyph `×` requires two strokes.
 
+<p align="center">
+  <img src="images/408.png" width="90%"/>
+</p>
+
 Handwritten variation is intended to preserve glyph identity, but readability and machine recognition should be tested separately for each style.
 
 <p align="center">
