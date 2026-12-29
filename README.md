@@ -98,6 +98,11 @@ $$
 The entire YOalphabet is constructed from 44 total lines: 32 outer square edges and 12 internal diagonals.
 
 <p align="center">
+  <img src="images/410.png" width="90%"/>
+</p>
+
+
+<p align="center">
   <img src="images/533.jpg" width="45%"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="images/408.png" width="40%"/>
