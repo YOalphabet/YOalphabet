@@ -1,6 +1,6 @@
 # YOalphabet — Binary Geometric Writing System
 
-## Numbers make letters. A script of 4×4 glyphs computed from 4-bit numbers.
+## Numbers make letters. Alphabet of 16 glyphs computed from 4-bit numbers.
 
 ### Procedural 4-bit geometric script: 16 balanced glyphs computed on the fly from nibbles (0x0–0xF) via two Boolean formulas — zero font tables required.
 
